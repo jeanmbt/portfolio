@@ -16,7 +16,6 @@ export interface Theme {
 
 
 // TODO: sort theme function
-// if themeToggle: dark....
 
 
 export const theme = createTheme({

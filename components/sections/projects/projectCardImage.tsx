@@ -1,7 +1,7 @@
 import { Box, Paper, Typography } from "@mui/material";
 
 export const ProjectCardImage = ({ image }: { image?: string }) => {
-  const paddingBottomValue = image ? "56.25%" : "30%"; // for example, 30% to make it shorter
+  const paddingBottomValue = image ? "56.25%" : "30%";
 
   return (
     <Box
@@ -9,11 +9,11 @@ export const ProjectCardImage = ({ image }: { image?: string }) => {
       sx={{
         position: 'relative',
         width: '87.1%',
-        paddingBottom: paddingBottomValue, // 16:9
-        overflow: 'hidden', // Ensure the image doesn't exceed the container
+        paddingBottom: paddingBottomValue,
+        overflow: 'hidden',
         borderBottomLeftRadius: "0",
         borderBottomRightRadius: "0",
-        backgroundColor: image ? 'rgba(0, 0, 0, 0.5)' : 'rgba(0, 0, 0, 0.5)', // Semi-transparent black for both cases
+        backgroundColor: image ? 'rgba(0, 0, 0, 0.5)' : 'rgba(0, 0, 0, 0.5)',
       }}
     >
       {image ? (
@@ -39,9 +39,9 @@ export const ProjectCardImage = ({ image }: { image?: string }) => {
             transform: 'translate(-50%, -50%)',
             fontFamily: "Koulen",
             letterSpacing: "0.05em",
-            color: "white", // Changed to white for visibility
+            color: "white",
             textAlign: 'center',
-            width: '100%', // Ensure the text is centered
+            width: '100%',
           }}
         >
           Image not available

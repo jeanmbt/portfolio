@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-// import { fetchCountry } from "../api/fetchCountry";
 
 async function fetchCountry({ latitude, longitude }:any) {
 
@@ -24,7 +23,6 @@ export const useCurrentLocation = () => {
     const { latitude, longitude } = position.coords;
     
     // TODO: fetch instead of hardcoded
-    // const userCountryCode = await fetchCountry({ latitude, longitude });
     const userCountryCode = "DE"
     setCountry(userCountryCode);
   }
